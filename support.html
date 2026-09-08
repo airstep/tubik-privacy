@@ -68,7 +68,7 @@ a{color:#2f6b3f}
 <!-- ============================== ENGLISH ============================== -->
 <section id="doc-en">
   <h1>Support</h1>
-  <p class="meta">Tubik for iOS · version 1.0 · updated <span class="fill">5 September 2026</span></p>
+  <p class="meta">Tubik for iOS · version 1.0 · updated <span class="fill">8 September 2026</span></p>
 
   <div class="tldr">
     <b>Write to <span class="fill">nrg.ck.ua@gmail.com</span> and you will get an answer,
@@ -96,7 +96,7 @@ a{color:#2f6b3f}
   <p>Tubik plays audio files that you add yourself. There are two ways in: the add button
   in the <b>Media</b> tab, which opens the Files app and takes anything reachable from
   there — the iPhone itself, iCloud Drive or another storage provider — and the built-in
-  browser, which can save the audio a page requests while you play it.</p>
+  browser, which can save a file the page links to directly.</p>
   <p>Tubik has no catalogue of its own and does not search for music on third-party
   services.</p>
 
@@ -151,9 +151,13 @@ a{color:#2f6b3f}
 
   <h2>5. The built-in browser</h2>
   <h3>I opened a page and no audio links appeared</h3>
-  <p>Start playing the audio on the page first. Tubik lists the direct audio links a page
-  <em>requests</em> — until the page asks for the file, there is nothing to show. The
-  button at the bottom right carries the count.</p>
+  <p>Tubik lists direct links to audio files — the ones a page exposes in its links, in
+  its player element, or in its own download button. Tapping that download button is
+  fine: the file lands in Tubik instead of leaving the app.</p>
+  <p>Starting playback often helps, because many players only load the file once you
+  press play. It is not the sound itself that counts, though: a site that streams without
+  ever exposing a file link has nothing to offer, no matter how long it plays.</p>
+  <p>The button at the bottom right carries the count.</p>
 
   <h3>A link I saw earlier is gone</h3>
   <p>The list keeps the fifteen most recent links for fifteen minutes. Links handed out by
@@ -161,8 +165,12 @@ a{color:#2f6b3f}
   its link would promise a file that no longer exists.</p>
 
   <h3>A page plays but nothing is offered</h3>
-  <p>Some streams are encrypted, and Tubik rejects those by design: it does not bypass
-  DRM, paywalls or sign-in. Please use only files you have the rights to.</p>
+  <p>Two different reasons. Some players never put a file address anywhere Tubik can see
+  it — the audio is assembled in the browser itself, and there is no link to list.
+  Others are encrypted, and those Tubik rejects by design: it does not bypass DRM,
+  paywalls, sign-in or any other technical protection.</p>
+  <p>You are responsible for the files you import — take only what you own or have the
+  right to use.</p>
 
   <h2>6. Your files and your data</h2>
   <p>Everything Tubik knows lives on the device: the audio files, the folder tree, the
@@ -197,7 +205,7 @@ a{color:#2f6b3f}
 <!-- ============================== УКРАЇНСЬКА ============================== -->
 <section id="doc-uk" class="hide">
   <h1>Підтримка</h1>
-  <p class="meta">Tubik для iOS · версія 1.0 · оновлено <span class="fill">5 вересня 2026</span></p>
+  <p class="meta">Tubik для iOS · версія 1.0 · оновлено <span class="fill">8 вересня 2026</span></p>
 
   <div class="tldr">
     <b>Пишіть на <span class="fill">nrg.ck.ua@gmail.com</span> — відповідь буде, зазвичай
@@ -224,8 +232,8 @@ a{color:#2f6b3f}
   <h3>Звідки беруться файли?</h3>
   <p>Tubik грає аудіофайли, які ви додаєте самі. Шляхів усередину два: кнопка додавання на
   вкладці <b>Медіа</b> — вона відкриває «Файли» й бере все, що звідти доступне: сам
-  iPhone, iCloud Drive чи інше сховище, — і вбудований браузер, який уміє зберегти аудіо,
-  що його запитує сторінка, поки ви його слухаєте.</p>
+  iPhone, iCloud Drive чи інше сховище, — і вбудований браузер, який уміє зберегти файл,
+  на який сторінка посилається напряму.</p>
   <p>Власного каталогу застосунок не має й музику на сторонніх сервісах не шукає.</p>
 
   <h3>Імпортував файли, а список порожній</h3>
@@ -279,9 +287,13 @@ a{color:#2f6b3f}
 
   <h2>5. Вбудований браузер</h2>
   <h3>Відкрив сторінку — аудіопосилань немає</h3>
-  <p>Спершу запустіть відтворення на самій сторінці. Tubik показує прямі аудіопосилання,
-  які сторінка <em>запитала</em>; поки вона не попросила файл, показувати нема чого.
-  Лічильник — на кнопці внизу праворуч.</p>
+  <p>Tubik показує прямі посилання на аудіофайли — ті, що сторінка віддає у своїх
+  посиланнях, у елементі плеєра або у власній кнопці завантаження. Тиснути ту кнопку
+  можна: файл потрапить у Tubik, а не виведе вас із застосунку.</p>
+  <p>Запустити відтворення часто допомагає — багато плеєрів підвантажують файл лише
+  тоді. Але справа не в самому звуці: сайт, який стримить, ніде не відкриваючи посилання
+  на файл, не дасть нічого, скільки б він не грав.</p>
+  <p>Лічильник — на кнопці внизу праворуч.</p>
 
   <h3>Посилання, яке я бачив раніше, зникло</h3>
   <p>Список тримає п'ятнадцять останніх посилань протягом п'ятнадцяти хвилин. Посилання,
@@ -289,8 +301,12 @@ a{color:#2f6b3f}
   рядок, що пережив своє посилання, обіцяв би файл, якого вже немає.</p>
 
   <h3>Сторінка грає, але нічого не пропонується</h3>
-  <p>Частина потоків зашифрована, і такі Tubik відхиляє свідомо: він не обходить DRM,
-  платний доступ чи вхід в акаунт. Користуйтеся лише файлами, права на які у вас є.</p>
+  <p>Причини дві. Частина плеєрів ніде не лишає адреси файлу, яку Tubik міг би побачити:
+  звук збирається просто в браузері, і переліковувати нема чого. Інші потоки
+  зашифровані, і такі Tubik відхиляє свідомо: він не обходить DRM, платний доступ, вхід
+  в акаунт чи будь-які інші технічні засоби захисту.</p>
+  <p>Ви відповідаєте за файли, які імпортуєте: беріть лише те, чим володієте або маєте
+  право користуватися.</p>
 
   <h2>6. Ваші файли й дані</h2>
   <p>Усе, що знає Tubik, живе на пристрої: аудіофайли, дерево тек, черга й налаштування.
