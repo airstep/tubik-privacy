@@ -7,6 +7,7 @@
 | `index.html` | <https://airstep.github.io/tubik-privacy/> | політика конфіденційності — Privacy Policy URL в App Store Connect, посилання у формі згоди AdMob, `kPrivacyPolicyUrl` |
 | `marketing.html` | <https://airstep.github.io/tubik-privacy/marketing.html> | сторінка застосунку — Marketing URL в App Store Connect |
 | `support.html` | <https://airstep.github.io/tubik-privacy/support.html> | підтримка — Support URL в App Store Connect, обов'язковий для сабміту |
+| `terms.html` | <https://airstep.github.io/tubik-privacy/terms.html> | умови використання — поле Terms of Service у Google Play, `kTermsOfUseUrl` на paywall (з 2026-11-13; до того — стандартний EULA Apple, на який сторінка й далі посилається для покупок в App Store) |
 
 ## Чому окремий репозиторій
 
