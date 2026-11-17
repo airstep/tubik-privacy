@@ -69,13 +69,13 @@ a{color:#2f6b3f}
 <!-- ============================== ENGLISH ============================== -->
 <section id="doc-en">
   <h1>Privacy Policy</h1>
-  <p class="meta">Tubik for iOS and Android · version 1.0 · policy version 2 · effective <span class="fill">3 September 2026</span></p>
+  <p class="meta">Tubik for iOS and Android · policy version 3 · effective <span class="fill">17 November 2026</span></p>
 
   <div class="tldr">
     <b>Your music, your folders and your settings stay on your device.</b> There is no
-    account, and we run no analytics of our own. Two things do leave it: in the free version Tubik shows ads,
-    which Google selects, and a check that tells the app whether your subscription is
-    active. Premium removes those ads and the requests behind them. Websites you open in
+    account. Three things do leave it: in the free version Tubik shows ads, which Google
+    selects; it measures, with Google Analytics for Firebase, which of our own ads led to an
+    install or a purchase; and a check tells the app whether your subscription is active. Premium removes those ads and the requests behind them. Websites you open in
     the built-in browser carry their own ads and trackers — those are theirs, not ours,
     and Premium does not touch them.
   </div>
@@ -89,8 +89,8 @@ a{color:#2f6b3f}
   <h2>2. What we collect about you</h2>
   <p><b>Nothing reaches us directly.</b> Tubik has no servers of its own, sends us no
   usage data, no diagnostics and no crash reports, and has no sign-up, no login and no
-  user profile. Two third-party services do receive data, and only because the free
-  version shows ads and the app sells a subscription.</p>
+  user profile. Three third-party services do receive data, and only because the free
+  version shows ads, we advertise the app, and the app sells a subscription.</p>
   <ul>
     <li><b>Google AdMob</b>, to select and measure the ads. It receives your device
     advertising identifier — only if you allow tracking when iOS asks — your IP address
@@ -112,9 +112,26 @@ a{color:#2f6b3f}
     generates for your installation, your device model, system version and store country.
     It receives no name, no email address and no payment details: your card is handled by
     Apple, and we never see it. RevenueCat acts under its
-    <a href="https://www.revenuecat.com/privacy" rel="noopener">own privacy policy</a>.</li>
+    <a href="https://www.revenuecat.com/privacy" rel="noopener">own privacy policy</a>.
+    With your consent (see Google Analytics for Firebase below), RevenueCat also passes
+    each purchase — product, price and currency — to Google Analytics, tied to that
+    installation's analytics identifier.</li>
+    <li><b>Google Analytics for Firebase</b>, so that we can tell which of our ads for
+    Tubik led to an install or a purchase. It receives an identifier the SDK creates for
+    your installation, your device advertising identifier — only if you allow tracking when
+    iOS asks, and on Android unless you turned it off in system settings — your IP address
+    and the approximate location derived from it, your device model and system version,
+    when the app was first opened and when it is used (sessions and screens), and
+    purchases. It receives nothing about what is inside your library or what you did in
+    the browser. Until you answer the consent question — and if you decline it — Google
+    Analytics runs in a limited mode without those identifiers. The answer is the same one
+    you give for advertising: where Google's consent form is shown (the EEA, the UK and
+    Switzerland) it is that form; elsewhere measurement is on together with ads. Google
+    Signals and User-ID are off, so Google does not link this data to your Google
+    account. Google acts under its
+    <a href="https://policies.google.com/privacy" rel="noopener">own privacy policy</a>.</li>
   </ul>
-  <p>Neither of them receives your music, your file names, your folders, what you played
+  <p>None of them receives your music, your file names, your folders, what you played
   or anything you did in the built-in browser. That never leaves the device. We ourselves
   see only totals — how many ads were shown, how many people subscribed — never an
   individual.</p>
@@ -142,8 +159,8 @@ a{color:#2f6b3f}
   </table>
 
   <h2>4. When Tubik connects to the internet</h2>
-  <p>Only in response to something you do. There is no background telemetry and no
-  periodic "phone home".</p>
+  <p>Apart from the measurement described in section 2, only in response to something you
+  do. There is no background telemetry of our own and no periodic "phone home".</p>
   <ul>
     <li><b>You open a page in the built-in browser.</b> The request goes to that website.
     It will see your IP address and whatever your browser sends, exactly as any browser
@@ -165,13 +182,15 @@ a{color:#2f6b3f}
     all.</li>
     <li><b>You open the app in the EEA, the UK or Switzerland.</b> The consent form is
     fetched from Google once, and your answer is then kept on the device.</li>
+    <li><b>You use the app.</b> Google Analytics for Firebase sends the events listed in
+    section 2 — first open, sessions, screens — in the limited mode until you consent.</li>
     <li><b>You buy or restore a subscription.</b> The purchase itself goes through Apple;
     the receipt is then checked with RevenueCat, which answers whether the subscription is
     active.</li>
   </ul>
   <p>None of these requests pass through servers operated by
-  <span class="fill">Taras Grygorovych Shevchenko, PE</span>, because there are none. The ad and subscription
-  requests go to Google and to RevenueCat under their own policies; the rest are between
+  <span class="fill">Taras Grygorovych Shevchenko, PE</span>, because there are none. The ad, measurement and
+  subscription requests go to Google and to RevenueCat under their own policies; the rest are between
   you and the site or server you asked for.</p>
 
   <h2>5. If you write to us</h2>
@@ -223,19 +242,20 @@ a{color:#2f6b3f}
     yourself live outside the app and stay where you put them.</li>
     <li><b>Change your advertising choices</b> — More → Manage consent, shown in the EEA,
     the UK and Switzerland; and Settings → Privacy &amp; Security → Tracking on the device
-    itself. A Premium subscription removes the ads altogether.</li>
+    itself. A Premium subscription removes the ads altogether. The same consent answer
+    governs Google Analytics for Firebase.</li>
   </ul>
   <p>If you are in the EU/EEA or the UK, the GDPR gives you rights of access, correction,
   erasure, restriction, objection and portability. We can only act on data we actually
   hold, which is limited to correspondence you send us (section 5); the legal basis for
   handling that is our legitimate interest in answering support requests. Personalised
-  advertising runs on your consent, given in the form described in section 4 and
-  withdrawable at any time; the subscription check runs on the necessity of performing our
+  advertising and the ad measurement by Google Analytics for Firebase run on your consent,
+  given in the form described in section 4 and withdrawable at any time; the subscription check runs on the necessity of performing our
   contract with you. Everything else never leaves your device, so you already control it
   directly. If you are a California resident: passing your advertising identifier to
-  Google for personalised advertising is <b>sharing</b> for cross-context behavioural
-  advertising under the CCPA/CPRA. Declining the tracking request, or subscribing to
-  Premium, stops it. We do not sell personal information for money.</p>
+  Google for personalised advertising, and passing install and purchase events to Google
+  to measure our ads, is <b>sharing</b> for cross-context behavioural advertising under the
+  CCPA/CPRA. Declining the tracking request stops the identifier being shared. We do not sell personal information for money.</p>
 
   <h2>9. Security</h2>
   <p>Your files and library data live in the app's private storage, protected by the
@@ -251,9 +271,10 @@ a{color:#2f6b3f}
   You can turn that sharing off in your device settings.</p>
 
   <h2>11. Changes to this policy</h2>
-  <p>This is version 2 of this policy. Version 1 said that Tubik collected nothing; that
-  stopped being true when advertising and subscriptions were added, and sections 2, 3, 4
-  and 8 were rewritten for it. If anything else changes — crash reporting, for instance —
+  <p>This is version 3 of this policy. Version 1 said that Tubik collected nothing; that
+  stopped being true when advertising and subscriptions were added, and version 2 rewrote
+  sections 2, 3, 4 and 8 for it. Version 3 adds Google Analytics for Firebase, used to
+  measure our own ads, to sections 2, 4 and 8. If anything else changes — crash reporting, for instance —
   this policy will be updated before the version that changes it is released, the App
   Store privacy information will be updated with it, and material changes will be noted in
   the release notes. The effective date at the top shows when this version took effect.</p>
@@ -273,12 +294,14 @@ a{color:#2f6b3f}
 <!-- ============================== УКРАЇНСЬКА ============================== -->
 <section id="doc-uk" class="hide">
   <h1>Політика конфіденційності</h1>
-  <p class="meta">Tubik для iOS та Android · версія 1.0 · редакція 2 · чинна з <span class="fill">3 вересня 2026</span></p>
+  <p class="meta">Tubik для iOS та Android · редакція 3 · чинна з <span class="fill">17 листопада 2026</span></p>
 
   <div class="tldr">
-    <b>Ваша музика, теки й налаштування залишаються на пристрої.</b> Немає ні акаунта, ні
-    власної аналітики. Пристрій покидають дві речі: у безкоштовній версії Tubik показує рекламу,
-    яку добирає Google, і перевірку, що каже застосунку, чи чинна ваша підписка. Premium
+    <b>Ваша музика, теки й налаштування залишаються на пристрої.</b> Немає акаунта.
+    Пристрій покидають три речі: у безкоштовній версії Tubik показує рекламу, яку добирає
+    Google; за допомогою Google Analytics for Firebase він вимірює, яка з нашої реклами
+    привела до встановлення чи покупки; і перевірка каже застосунку, чи чинна ваша
+    підписка. Premium
     прибирає цю рекламу й запити за нею. Сайти, які ви відкриваєте у вбудованому браузері,
     несуть власну рекламу й трекери — вони їхні, не наші, і Premium їх не стосується.
   </div>
@@ -292,8 +315,9 @@ a{color:#2f6b3f}
   <h2>2. Які дані ми про вас збираємо</h2>
   <p><b>До нас безпосередньо не потрапляє нічого.</b> У Tubik немає власних серверів, він
   не надсилає нам ні даних про використання, ні діагностики, ні звітів про падіння; немає
-  реєстрації, входу й профілю користувача. Дані отримують дві сторонні служби — і лише
-  тому, що безкоштовна версія показує рекламу, а застосунок продає підписку.</p>
+  реєстрації, входу й профілю користувача. Дані отримують три сторонні служби — і лише
+  тому, що безкоштовна версія показує рекламу, ми рекламуємо застосунок, а він продає
+  підписку.</p>
   <ul>
     <li><b>Google AdMob</b> — щоб дібрати рекламу й порахувати покази. Отримує рекламний
     ідентифікатор вашого пристрою (тільки якщо ви дозволили відстеження, коли про це
@@ -316,6 +340,22 @@ a{color:#2f6b3f}
     адреси пошти, ні платіжних даних: вашою карткою розпоряджається Apple, і ми її не
     бачимо. RevenueCat діє за
     <a href="https://www.revenuecat.com/privacy" rel="noopener">власною політикою
+    конфіденційності</a>. За вашої згоди (див. Google Analytics for Firebase нижче)
+    RevenueCat ще й передає кожну покупку — продукт, ціну й валюту — у Google Analytics,
+    прив'язану до аналітичного ідентифікатора цієї установки.</li>
+    <li><b>Google Analytics for Firebase</b> — щоб ми бачили, яка з нашої реклами Tubik
+    привела до встановлення чи покупки. Отримує ідентифікатор, який SDK створює для вашої
+    установки, рекламний ідентифікатор пристрою (на iOS — тільки якщо ви дозволили
+    відстеження, на Android — якщо ви не вимкнули його в налаштуваннях системи), вашу
+    IP-адресу й приблизне місцезнаходження з неї, модель пристрою й версію системи, коли
+    застосунок уперше відкрили й коли ним користуються (сесії й екрани), а також покупки.
+    Нічого не отримує про вміст вашої медіатеки чи про те, що ви робили в браузері. Доки
+    ви не відповіли на запит згоди — і якщо відмовили, — Google Analytics працює в
+    обмеженому режимі без цих ідентифікаторів. Відповідь та сама, що й для реклами: там,
+    де Google показує форму згоди (ЄЕЗ, Велика Британія, Швейцарія), — це вона; деінде
+    вимірювання ввімкнене разом із рекламою. Google Signals і User-ID вимкнені, тож Google
+    не зв'язує ці дані з вашим акаунтом Google. Google діє за
+    <a href="https://policies.google.com/privacy" rel="noopener">власною політикою
     конфіденційності</a>.</li>
   </ul>
   <p>Жодна з них не отримує вашої музики, імен файлів, тек, історії прослуховувань і
@@ -345,8 +385,8 @@ a{color:#2f6b3f}
   </table>
 
   <h2>4. Коли Tubik виходить у мережу</h2>
-  <p>Лише у відповідь на вашу дію. Немає фонової телеметрії й немає періодичних звернень
-  «додому».</p>
+  <p>Окрім вимірювання з розділу 2 — лише у відповідь на вашу дію. Немає власної фонової
+  телеметрії й немає періодичних звернень «додому».</p>
   <ul>
     <li><b>Ви відкриваєте сторінку у вбудованому браузері.</b> Запит іде на цей сайт. Він
     бачить вашу IP-адресу й те, що зазвичай надсилає браузер — так само, як у будь-якому
@@ -368,12 +408,14 @@ a{color:#2f6b3f}
     <li><b>Ви відкриваєте застосунок у ЄЕЗ, Великій Британії чи Швейцарії.</b> Форма згоди
     один раз завантажується від Google, а ваша відповідь далі зберігається на
     пристрої.</li>
+    <li><b>Ви користуєтеся застосунком.</b> Google Analytics for Firebase надсилає події з
+    розділу 2 — перше відкриття, сесії, екрани, — до вашої згоди в обмеженому режимі.</li>
     <li><b>Ви купуєте або відновлюєте підписку.</b> Сама покупка проходить через Apple;
     далі чек перевіряється в RevenueCat, і той відповідає, чи підписка чинна.</li>
   </ul>
   <p>Жоден із цих запитів не проходить через сервери
-  <span class="fill">Taras Grygorovych Shevchenko, PE</span>, бо їх немає. Запити реклами й підписки йдуть до
-  Google і до RevenueCat за їхніми політиками; решта — між вами й тим сайтом чи сервером,
+  <span class="fill">Taras Grygorovych Shevchenko, PE</span>, бо їх немає. Запити реклами, вимірювання й
+  підписки йдуть до Google і до RevenueCat за їхніми політиками; решта — між вами й тим сайтом чи сервером,
   який ви самі попросили.</p>
 
   <h2>5. Якщо ви нам напишете</h2>
@@ -426,18 +468,21 @@ a{color:#2f6b3f}
     чи зберегли, живуть поза застосунком і залишаються там, куди ви їх поклали.</li>
     <li><b>Змінити свій вибір щодо реклами</b> — More → «Керування згодою» (рядок є в
     ЄЕЗ, Великій Британії та Швейцарії) і Налаштування → Конфіденційність і безпека →
-    Відстеження на самому пристрої. Підписка Premium прибирає рекламу зовсім.</li>
+    Відстеження на самому пристрої. Підписка Premium прибирає рекламу зовсім. Та сама
+    відповідь щодо згоди керує й Google Analytics for Firebase.</li>
   </ul>
   <p>Якщо ви перебуваєте в ЄС/ЄЕЗ або Великій Британії, GDPR дає вам права на доступ,
   виправлення, стирання, обмеження обробки, заперечення й перенесення даних. Ми можемо
   діяти лише щодо тих даних, які фактично маємо, — а це лише переписка, яку ви нам
   надіслали (розділ 5); правова підстава для її обробки — наш законний інтерес у
-  відповіді на звернення. Персоналізована реклама тримається на вашій згоді, яку ви даєте
-  у формі з розділу 4 і можете відкликати будь-коли; перевірка підписки — на потребі
+  відповіді на звернення. Персоналізована реклама й вимірювання реклами через Google
+  Analytics for Firebase тримаються на вашій згоді, яку ви даєте у формі з розділу 4 і
+  можете відкликати будь-коли; перевірка підписки — на потребі
   виконати договір із вами. Усе інше не покидає вашого пристрою, тобто ви й так керуєте
   цим напряму. Якщо ви мешканець Каліфорнії: передача вашого рекламного ідентифікатора до
-  Google для персоналізованої реклами є <b>«sharing»</b> для міжконтекстної поведінкової
-  реклами в розумінні CCPA/CPRA. Відмова у відстеженні або підписка Premium це припиняє.
+  Google для персоналізованої реклами, а також передача подій встановлення й покупок до
+  Google для вимірювання нашої реклами є <b>«sharing»</b> для міжконтекстної поведінкової
+  реклами в розумінні CCPA/CPRA. Відмова у відстеженні припиняє передачу ідентифікатора.
   Персональну інформацію за гроші ми не продаємо.</p>
 
   <h2>9. Безпека</h2>
@@ -455,9 +500,10 @@ a{color:#2f6b3f}
   Console. Вимкнути це надсилання можна в налаштуваннях пристрою.</p>
 
   <h2>11. Зміни в цій політиці</h2>
-  <p>Це редакція 2 цієї політики. Редакція 1 стверджувала, що Tubik не збирає нічого; це
-  перестало бути правдою, коли з'явилися реклама й підписка, і під них переписані розділи
-  2, 3, 4 та 8. Якщо зміниться щось іще — скажімо, додасться збір падінь, — політику буде
+  <p>Це редакція 3 цієї політики. Редакція 1 стверджувала, що Tubik не збирає нічого; це
+  перестало бути правдою, коли з'явилися реклама й підписка, і редакція 2 переписала під
+  них розділи 2, 3, 4 та 8. Редакція 3 додає в розділи 2, 4 та 8 Google Analytics for
+  Firebase, яким ми вимірюємо власну рекламу. Якщо зміниться щось іще — скажімо, додасться збір падінь, — політику буде
   оновлено до випуску тієї версії, разом із нею оновиться інформація про конфіденційність
   у App Store, а про суттєві зміни ми напишемо в примітках до випуску. Дата вгорі
   показує, з якого числа чинна ця редакція.</p>
