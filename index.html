@@ -69,7 +69,7 @@ a{color:#2f6b3f}
 <!-- ============================== ENGLISH ============================== -->
 <section id="doc-en">
   <h1>Privacy Policy</h1>
-  <p class="meta">Tubik for iOS and Android · policy version 3 · effective <span class="fill">17 November 2026</span></p>
+  <p class="meta">Tubik for iOS and Android · policy version 4 · effective <span class="fill">2 December 2026</span></p>
 
   <div class="tldr">
     <b>Your music, your folders and your settings stay on your device.</b> There is no
@@ -113,6 +113,11 @@ a{color:#2f6b3f}
     It receives no name, no email address and no payment details: your card is handled by
     Apple, and we never see it. RevenueCat acts under its
     <a href="https://www.revenuecat.com/privacy" rel="noopener">own privacy policy</a>.
+    It also receives a few rough usage figures tied to that identifier — how many tracks
+    are in your library and how many the phone scan found (in bands, not exact numbers),
+    how you added your first music, and which first steps you completed — so we can see
+    whether new users manage to start listening. They never include file names, titles
+    or folders.
     With your consent (see Google Analytics for Firebase below), RevenueCat also passes
     each purchase — product, price and currency — to Google Analytics, tied to that
     installation's analytics identifier.</li>
@@ -157,6 +162,24 @@ a{color:#2f6b3f}
     <tr><td>Your advertising consent answer, and the counters that keep ads apart</td><td>Including the moment until which ads are paused after you watch a rewarded video</td></tr>
     <tr><td>The last known state of your subscription</td><td>So Premium keeps working while you are offline</td></tr>
   </table>
+
+  <h3>Music already on your phone (Android)</h3>
+  <p>On Android you can ask Tubik to find music that is already on your phone.
+  Only when you tap <b>Find music on this phone</b> does the app ask Android for
+  permission to read music and audio files. With that permission Tubik looks
+  through the phone's media index for music tracks — names, durations, sizes
+  and folders — and shows you what it found. Nothing is copied until you pick
+  the folders and confirm; the tracks you pick are copied into Tubik's own
+  storage and are then treated like any other imported file (see the table
+  above). The list of what was found is not stored and does not leave your
+  device; the only thing Tubik records is a rough count of how many tracks
+  were found (in bands such as 0, 1–9, 10–49, 50+), sent to RevenueCat with
+  the usage figures described in section 2, never the names or contents of
+  your files. You can withdraw the permission at any time in Android Settings ›
+  Apps › Tubik › Permissions; tracks already copied stay in Tubik until you
+  delete them. On iPhone this feature does not exist: iOS does not let apps
+  read other apps' audio files, so you add music through the Files app or
+  Share › Tubik.</p>
 
   <h2>4. When Tubik connects to the internet</h2>
   <p>Apart from the measurement described in section 2, only in response to something you
@@ -244,6 +267,9 @@ a{color:#2f6b3f}
     the UK and Switzerland; and Settings → Privacy &amp; Security → Tracking on the device
     itself. A Premium subscription removes the ads altogether. The same consent answer
     governs Google Analytics for Firebase.</li>
+    <li><b>Stop Tubik reading your music folders</b> — Android Settings › Apps › Tubik ›
+    Permissions › Music and audio › Don't allow. The phone scan then asks again only if
+    you tap it.</li>
   </ul>
   <p>If you are in the EU/EEA or the UK, the GDPR gives you rights of access, correction,
   erasure, restriction, objection and portability. We can only act on data we actually
@@ -271,10 +297,13 @@ a{color:#2f6b3f}
   You can turn that sharing off in your device settings.</p>
 
   <h2>11. Changes to this policy</h2>
-  <p>This is version 3 of this policy. Version 1 said that Tubik collected nothing; that
+  <p>This is version 4 of this policy. Version 1 said that Tubik collected nothing; that
   stopped being true when advertising and subscriptions were added, and version 2 rewrote
   sections 2, 3, 4 and 8 for it. Version 3 adds Google Analytics for Firebase, used to
-  measure our own ads, to sections 2, 4 and 8. If anything else changes — crash reporting, for instance —
+  measure our own ads, to sections 2, 4 and 8. Version 4 adds the Android phone scan
+  (sections 3 and 8): reading music already on the device, with your permission, and
+  copying the tracks you pick; and it lists in section 2 the rough usage figures sent to
+  RevenueCat. If anything else changes — crash reporting, for instance —
   this policy will be updated before the version that changes it is released, the App
   Store privacy information will be updated with it, and material changes will be noted in
   the release notes. The effective date at the top shows when this version took effect.</p>
@@ -287,14 +316,14 @@ a{color:#2f6b3f}
   <footer>
     <p><b>Contact:</b> <span class="fill">nrg.ck.ua@gmail.com</span></p>
     <p><b>Published at:</b> <span class="fill">https://airstep.github.io/tubik-privacy/</span></p>
-    <p>Tubik 1.0 · policy version 2 · effective <span class="fill">3 September 2026</span></p>
+    <p>Tubik 1.0 · policy version 4 · effective <span class="fill">2 December 2026</span></p>
   </footer>
 </section>
 
 <!-- ============================== УКРАЇНСЬКА ============================== -->
 <section id="doc-uk" class="hide">
   <h1>Політика конфіденційності</h1>
-  <p class="meta">Tubik для iOS та Android · редакція 3 · чинна з <span class="fill">17 листопада 2026</span></p>
+  <p class="meta">Tubik для iOS та Android · редакція 4 · чинна з <span class="fill">2 грудня 2026</span></p>
 
   <div class="tldr">
     <b>Ваша музика, теки й налаштування залишаються на пристрої.</b> Немає акаунта.
@@ -340,7 +369,12 @@ a{color:#2f6b3f}
     адреси пошти, ні платіжних даних: вашою карткою розпоряджається Apple, і ми її не
     бачимо. RevenueCat діє за
     <a href="https://www.revenuecat.com/privacy" rel="noopener">власною політикою
-    конфіденційності</a>. За вашої згоди (див. Google Analytics for Firebase нижче)
+    конфіденційності</a>. Також отримує кілька приблизних показників використання,
+    прив'язаних до цього ідентифікатора, — скільки треків у медіатеці і скільки знайшов
+    скан телефона (діапазонами, не точними числами), як ви додали першу музику і які
+    перші кроки пройшли, — щоб ми бачили, чи вдається новачкам почати слухати. Назв
+    файлів, треків чи тек серед них нема ніколи. За вашої згоди (див. Google Analytics
+    for Firebase нижче)
     RevenueCat ще й передає кожну покупку — продукт, ціну й валюту — у Google Analytics,
     прив'язану до аналітичного ідентифікатора цієї установки.</li>
     <li><b>Google Analytics for Firebase</b> — щоб ми бачили, яка з нашої реклами Tubik
@@ -383,6 +417,24 @@ a{color:#2f6b3f}
     <tr><td>Вашу відповідь у формі згоди на рекламу й лічильники, які розводять покази в часі</td><td>Зокрема момент, до якого реклама на паузі після перегляду ролика з винагородою</td></tr>
     <tr><td>Останній відомий стан вашої підписки</td><td>Щоб Premium працював і без мережі</td></tr>
   </table>
+
+  <h3>Музика, яка вже є на телефоні (Android)</h3>
+  <p>На Android можна попросити Tubik знайти музику, яка вже лежить на
+  телефоні. Лише після тапу <b>«Знайти музику на телефоні»</b> застосунок
+  просить в Android дозвіл читати музику й аудіо. З цим дозволом Tubik
+  переглядає медіаіндекс телефона й знаходить музичні треки — назви,
+  тривалість, розмір і теки — та показує вам знайдене. Нічого не копіюється,
+  доки ви не виберете теки й не підтвердите; вибрані треки копіюються у
+  власне сховище Tubik і далі є звичайними імпортованими файлами (див.
+  таблицю вище). Список знайденого не зберігається й не залишає пристрою;
+  Tubik фіксує лише приблизну кількість знайдених треків (діапазонами: 0,
+  1–9, 10–49, 50+), яка йде в RevenueCat разом з показниками
+  використання з розділу 2, — ніколи не назви чи вміст ваших файлів. Дозвіл
+  можна відкликати будь-коли в Налаштуваннях Android › Застосунки › Tubik ›
+  Дозволи; уже скопійовані треки лишаються в Tubik, доки ви їх не видалите.
+  На iPhone цієї функції нема: iOS не дає застосункам читати аудіофайли
+  інших застосунків, тож музику туди додають через «Файли» або
+  «Поділитися» › Tubik.</p>
 
   <h2>4. Коли Tubik виходить у мережу</h2>
   <p>Окрім вимірювання з розділу 2 — лише у відповідь на вашу дію. Немає власної фонової
@@ -470,6 +522,9 @@ a{color:#2f6b3f}
     ЄЕЗ, Великій Британії та Швейцарії) і Налаштування → Конфіденційність і безпека →
     Відстеження на самому пристрої. Підписка Premium прибирає рекламу зовсім. Та сама
     відповідь щодо згоди керує й Google Analytics for Firebase.</li>
+    <li><b>Заборонити Tubik читати теки з музикою</b> — Налаштування Android ›
+    Застосунки › Tubik › Дозволи › Музика й аудіо › Не дозволяти. Скан телефона тоді
+    спитає знову лише після вашого тапу.</li>
   </ul>
   <p>Якщо ви перебуваєте в ЄС/ЄЕЗ або Великій Британії, GDPR дає вам права на доступ,
   виправлення, стирання, обмеження обробки, заперечення й перенесення даних. Ми можемо
@@ -500,10 +555,13 @@ a{color:#2f6b3f}
   Console. Вимкнути це надсилання можна в налаштуваннях пристрою.</p>
 
   <h2>11. Зміни в цій політиці</h2>
-  <p>Це редакція 3 цієї політики. Редакція 1 стверджувала, що Tubik не збирає нічого; це
+  <p>Це редакція 4 цієї політики. Редакція 1 стверджувала, що Tubik не збирає нічого; це
   перестало бути правдою, коли з'явилися реклама й підписка, і редакція 2 переписала під
   них розділи 2, 3, 4 та 8. Редакція 3 додає в розділи 2, 4 та 8 Google Analytics for
-  Firebase, яким ми вимірюємо власну рекламу. Якщо зміниться щось іще — скажімо, додасться збір падінь, — політику буде
+  Firebase, яким ми вимірюємо власну рекламу. Редакція 4 додає скан телефона на Android
+  (розділи 3 і 8): читання музики, що вже є на пристрої, з вашого дозволу, і копіювання
+  вибраних треків, а також називає в розділі 2 приблизні показники використання, що йдуть
+  у RevenueCat. Якщо зміниться щось іще — скажімо, додасться збір падінь, — політику буде
   оновлено до випуску тієї версії, разом із нею оновиться інформація про конфіденційність
   у App Store, а про суттєві зміни ми напишемо в примітках до випуску. Дата вгорі
   показує, з якого числа чинна ця редакція.</p>
@@ -516,7 +574,7 @@ a{color:#2f6b3f}
   <footer>
     <p><b>Контакт:</b> <span class="fill">nrg.ck.ua@gmail.com</span></p>
     <p><b>Опубліковано за адресою:</b> <span class="fill">https://airstep.github.io/tubik-privacy/</span></p>
-    <p>Tubik 1.0 · редакція 2 · чинна з <span class="fill">3 вересня 2026</span></p>
+    <p>Tubik 1.0 · редакція 4 · чинна з <span class="fill">2 грудня 2026</span></p>
   </footer>
 </section>
 
